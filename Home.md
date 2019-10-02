@@ -47,7 +47,3 @@ Moreover, the repost will present the purpose and the feature of the software, t
 Dementia Tool is a software that provide different and useful tool for its users. Its potential user can use the app to remind them of any task that may or may not remind them at a certain time or a specific location. The app also works as a location tracker on which will allow the user to know where they’re currently located.
 ### 1.3 References
 IEEE Template for System Requirement Specification Documents
-	
-## Appendix A: Analysis Models
-<Optionally, include any pertinent analysis models, such as data flow diagrams, class diagrams, state-transition diagrams, or entity-relationship diagrams.> [refer to previous tasks]
-
