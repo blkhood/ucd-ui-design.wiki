@@ -1,17 +1,14 @@
-| 4.1 System Feature |
+| System Features |
 |-------------|
-| 4.2 System Feature 2 (and so on) |
-| 4.3 Other Nonfunctional Requirements	 |
-| 4.4 Communications Interfaces |
-| 4.5 Safety Requirements |
-| 4.6 Security Requirements |
-| 4.7 Software Quality Attributes |
-| 4.8 Business Rules |
+| 4.1 Location tracker |
+| 4.2 Activity monitoring |
+| 4.3 Task Management |
+| 4.4 User-authentication |
 
 # 4.	System Features
 This section is dedicated to the features of the Dementia-app, their explanation and how they are being used to achieve the target user requirement.
 
-## **4.1	Remote location monitoring**
+## **4.1 Remote location monitoring**
 * #### REQ-1: remote server connection
 ### 4.1.1	Description and Priority	
 Users can directly monitor and report on the location of the patient over an internet connection. Since this is the ultimate point of the product it of HIGH priority, cost associated with hosting a p2p (peer to peer) connection server is marginal as well as the cost of GPS tracker and or a mobile application for a smartphone.
