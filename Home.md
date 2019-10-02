@@ -7,7 +7,7 @@ by: <br>
 <br> 
 
 ## Part 1
-1. [Introduction](##1.Introduction)
+1. [Introduction](user-content-1-introduction)
    1. Purpose
    2. Document Conventions
    3. Intended Audience and Reading Suggestions
