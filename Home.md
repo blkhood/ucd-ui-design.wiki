@@ -4,10 +4,9 @@ Version 1.0
 by: <br>
 100052234 Chhaya Sok <br>
 102079222 Alexey Maksimets <br>
-<br> 
 
 ## Part 1
-1. Introduction
+1. Intro (this page)
    1. Purpose
    2. Document Conventions
    3. Intended Audience and Reading Suggestions
