@@ -7,7 +7,7 @@ by: <br>
 <br> 
 
 ## Part 1
-1. [Introduction](user-content-1-introduction)
+1. [Introduction](##1.Introduction)
    1. Purpose
    2. Document Conventions
    3. Intended Audience and Reading Suggestions
@@ -39,7 +39,7 @@ by: <br>
 5. [Other Requirements](wiki/Non-functional-Requirements) 
 6. [Appendix A: Analysis Models](wiki/Glossary) 
 
-## 1. Introduction
+##1.Introduction
 ### 1.1 Purpose 
 The purpose of this document is to present the Dementia-App software. 
 Moreover, the repost will present the purpose and the feature of the software, the User Interface of the software. And how the software will do to help it user. This report work as a guide for it user and to make the user in better understanding on how the software works.
