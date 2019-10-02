@@ -13,7 +13,7 @@ by: <br>
    3. Intended Audience and Reading Suggestions
    4. Product Scope
    5. References
-2. [Overall Description](../Description)
+2. [Overall Description](ucd-ui-design/Description)
    1. Product Perspective
    2. Product Functions
    3. User Classes and Characteristics
