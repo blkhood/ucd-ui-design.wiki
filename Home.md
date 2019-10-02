@@ -22,12 +22,12 @@ by: <br>
    6. User Documentation
    7. Assumptions and Dependencies
 ## Part 2
-3. [External Interface Requirements](../UI)
+3. [External Interface Requirements](wiki/UI)
    1. User Interfaces
    2. Hardware Interfaces
    3. Software Interfaces
    4. Communications Interfaces
-4. [System Features](../System-Features)
+4. [System Features](wiki/System-Features)
    1. System Feature
    2. System Feature 2 (and so on)
    3. Other Nonfunctional Requirements	
@@ -36,8 +36,8 @@ by: <br>
    6. Security Requirements	
    7. Software Quality Attributes	
    8. Business Rules
-5. [Other Requirements](../Non-functional-Requirements) 
-6. [Appendix A: Analysis Models](../Glossary) 
+5. [Other Requirements](wiki/Non-functional-Requirements) 
+6. [Appendix A: Analysis Models](wiki/Glossary) 
 
 ## 1. Introduction
 ### 1.1 Purpose 
